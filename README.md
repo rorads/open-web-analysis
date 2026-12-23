@@ -1,7 +1,9 @@
 # open-web-analysis
 
+Write-up: [What National Anthems Quietly Stopped Singing](https://rorads.com/writing/god-vs-guns-national-anthems/).
+
 A collection of ground-up **qualitative→quantitative** analyses, most destined for
-my blog at [rorads.github.io](https://rorads.github.io).
+my blog at [rorads.com](https://rorads.com).
 
 Each analysis answers a question whose evidence is *not* sitting in a clean dataset.
 Instead the evidence is scattered, qualitative, and associative across the **open web**
